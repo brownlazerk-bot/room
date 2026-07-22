@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useApp, PublicPage } from '../../context/AppContext';
-import { Phone, MessageCircle, Menu, X, Compass } from 'lucide-react';
+import { Phone, MessageCircle, Menu, X } from 'lucide-react';
 
 export const Navbar: React.FC = () => {
   const { activePage, setActivePage, contactInfo, siteSettings } = useApp();
@@ -36,36 +36,6 @@ export const Navbar: React.FC = () => {
     <header className={`sticky top-0 z-40 transition-all duration-300 ${
       isScrolled ? 'bg-[#070c1a]/95 backdrop-blur-md shadow-2xl py-3 border-b border-[#1e293b]' : 'bg-[#070c1a] py-5 border-b border-[#17223b]'
     }`}>
-      {/* Top micro contact bar */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-2 hidden md:flex justify-between items-center text-xs text-slate-400 border-b border-[#17223b]/60 pb-2">
-        <div className="flex items-center space-x-6 font-light tracking-wide">
-          <span className="flex items-center space-x-1.5 text-amber-200/80">
-            <Compass className="w-3.5 h-3.5 text-[#d4af37]" />
-            <span>{contactInfo.address}</span>
-          </span>
-          <span className="text-slate-500">|</span>
-          <span>{contactInfo.workingHours}</span>
-        </div>
-        <div className="flex items-center space-x-4">
-          <a
-            href={`tel:${contactInfo.phone1.replace(/[^0-9+]/g, '')}`}
-            className="flex items-center space-x-1.5 hover:text-[#d4af37] transition-colors"
-          >
-            <Phone className="w-3.5 h-3.5 text-[#d4af37]" />
-            <span>{contactInfo.phone1}</span>
-          </a>
-          <a
-            href={`https://wa.me/${contactInfo.whatsappNumber.replace(/[^0-9]/g, '')}`}
-            target="_blank"
-            rel="noreferrer"
-            className="flex items-center space-x-1.5 text-emerald-400 hover:text-emerald-300 transition-colors"
-          >
-            <MessageCircle className="w-3.5 h-3.5" />
-            <span>VIP WhatsApp</span>
-          </a>
-        </div>
-      </div>
-
       {/* Main Navbar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Brand Logo */}

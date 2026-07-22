@@ -1,6 +1,5 @@
 import React from 'react';
 import { AppProvider, useApp } from './context/AppContext';
-import { SimulatorHeader } from './components/public/SimulatorHeader';
 import { Navbar } from './components/public/Navbar';
 import { Footer } from './components/public/Footer';
 import { DetailModal } from './components/public/DetailModal';
@@ -41,7 +40,6 @@ const MainAppContent: React.FC = () => {
     if (!adminUser) {
       return (
         <div className="min-h-screen bg-[#050814] flex flex-col">
-          <SimulatorHeader />
           <AdminForbidden />
         </div>
       );
@@ -49,7 +47,6 @@ const MainAppContent: React.FC = () => {
 
     return (
       <div className="min-h-screen bg-[#070c1a] flex flex-col">
-        <SimulatorHeader />
         <AdminLayout>
           {(activeTab: AdminTab) => {
             switch (activeTab) {
@@ -110,7 +107,6 @@ const MainAppContent: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-[#070c1a] text-slate-100 font-sans flex flex-col selection:bg-[#d4af37] selection:text-black">
-      <SimulatorHeader />
       <Navbar />
 
       <main className="flex-1">
