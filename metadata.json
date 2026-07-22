@@ -1,0 +1,6 @@
+{
+  "name": "Sky View Apartment",
+  "description": "Luxury Sky View Apartment Website",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
